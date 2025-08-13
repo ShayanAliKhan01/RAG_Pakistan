@@ -25,3 +25,5 @@ A **Retrieval-Augmented Generation (RAG) app** that lets you ask questions about
 pip install streamlit sentence-transformers torch requests python-dotenv
 # RAG_Pakistan
 # RAG_Pakistan
+# RAG_Pakistan
+# RAG_Pakistan
