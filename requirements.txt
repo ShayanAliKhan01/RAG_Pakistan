@@ -1,0 +1,7 @@
+python-dotenv
+python-docx
+sentence-transformers
+torch
+tiktoken
+openai
+requests
